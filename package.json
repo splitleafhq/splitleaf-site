@@ -27,9 +27,9 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/compiler-rs": "^0.5.3",
-    "astro": "^7.4.13",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "astro": "^7.4.14",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "typescript": "^5.9.0"
   },
   "engines": {
