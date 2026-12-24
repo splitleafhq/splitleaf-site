@@ -50,7 +50,7 @@ jobs:
           check-latest: true
           cache: npm
       - run: npm ci
-      - run: npm run check
+      - run: npm run typecheck
 
   build:
     runs-on: ubuntu-latest
