@@ -3,15 +3,15 @@
   "version": "1.0.0",
   "private": true,
   "description": "Website for splitleaf.net",
-  "homepage": "https://github.com/seriouslysean/splitleaf.net#readme",
+  "homepage": "https://github.com/splitleafhq/splitleaf-site#readme",
   "bugs": {
-    "url": "https://github.com/seriouslysean/splitleaf.net/issues"
+    "url": "https://github.com/splitleafhq/splitleaf-site/issues"
   },
   "license": "MIT",
   "author": "Sean Kennedy <sean@codeserious.com>",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/seriouslysean/splitleaf.net.git"
+    "url": "git+ssh://git@github.com/splitleafhq/splitleaf-site.git"
   },
   "type": "module",
   "scripts": {
