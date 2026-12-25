@@ -2,7 +2,7 @@
 
 ## Checks
 
-Run `git config core.hooksPath .githooks` once per clone. The pre-push hook then runs `scripts/check`, the same checks as CI, and a failed check stops the push.
+Run `scripts/check` before every push: the same checks as CI. It installs the packages first when they are missing or old.
 
 ## License
 
